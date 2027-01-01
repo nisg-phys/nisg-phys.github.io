@@ -1,0 +1,24 @@
+---
+version: 1
+overrides:
+  _includes/footer.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/footer.liquid
+    upstream_sha256: 65219faad5445eb4456649d77921acd07845875bbcad4fb8f33b12b3d52d96d2
+    local_sha256: 254977bccf652c769b39063a0cf8af03402fdb3565f533ed52096a82bd0083b6
+    acknowledged_at: '2027-01-01'
+  _includes/header.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/header.liquid
+    upstream_sha256: c8663513baded68d9fa5fbe4d6363a976535bbe201efe5138243d0ff03101058
+    local_sha256: '0987b8880399451d638fe9b476e0192f01934e27b07578448eb3ef13fe9ce282'
+    acknowledged_at: '2027-01-01'
+  assets/css/main.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: assets/css/main.scss
+    upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
+    local_sha256: e8ba08c8d18e6400ff115a3c24b7af3e4f776203148a2cecc03009296380fa5f
+    acknowledged_at: '2027-01-01'

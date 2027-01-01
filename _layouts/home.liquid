@@ -1,0 +1,62 @@
+---
+layout: default
+---
+<div class="post ed-home">
+  <section class="ed-hero">
+    <div class="ed-hero-text">
+      <div class="ed-hero-title">
+        <h1>{{ page.headline }}</h1>
+        <p>{{ page.tagline }}</p>
+      </div>
+      <p>{{ page.lead }}</p>
+    </div>
+    {% include editorial/shelf.liquid %}
+    <ol class="ed-steps">
+      {% for step in page.steps %}
+        <li>
+          <h2>{{ step.title }}</h2>
+          <p>{{ step.text }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  {{ content }}
+
+  <section class="ed-row">
+    <h2>{{ page.physics.title }}</h2>
+    {{ page.physics.text | markdownify }}
+    {% if page.physics.papers %}
+      <ul class="ed-papers">
+        {% for paper in page.physics.papers %}
+          <li>
+            <h3>
+              <a href="{{ paper.url }}">{{ paper.title }}</a>
+            </h3>
+            <p>
+              {{ paper.authors }}. <em>{{ paper.venue }}</em>
+            </p>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    <p>
+      <a href="{{ '/research/' | relative_url }}">More about my research</a>
+    </p>
+  </section>
+
+  {% if page.announcements.enabled and site.news != blank %}
+    <section class="ed-row">
+      <h2>News</h2>
+      <ul class="ed-dated">
+        {% assign news = site.news | reverse %}
+        {% for item in news limit: page.announcements.limit %}
+          <li>
+            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+            <div>{{ item.content }}</div>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+</div>
