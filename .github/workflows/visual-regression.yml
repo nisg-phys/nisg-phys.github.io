@@ -63,8 +63,8 @@ jobs:
           sudo apt-get install -y imagemagick python3-pip
           pip3 install --user jupyter nbconvert
 
-      - name: Install Playwright browser 🧪
-        run: npx playwright install --with-deps chromium
+      - name: Install Playwright browsers 🧪
+        run: npx playwright install --with-deps chromium webkit
 
       - name: Run visual regression checks 👀
         run: |
