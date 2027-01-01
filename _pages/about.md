@@ -1,24 +1,45 @@
 ---
-layout: about
+layout: home
 title: About
 permalink: /
 subtitle: AI engineer at Target India. PhD in theoretical physics.
 
+headline: Nishant Gupta
+tagline: AI engineer at Target India, with a PhD in theoretical physics
+lead: >-
+  I build multi-agent LLM systems for planogram automation: planning how products are arranged on store shelves. My focus is reliability, through evaluation, constraint checking and self-correction.
+
+# Shown under the shelf illustration
+steps:
+  - title: Brief
+    text: Business goals and merchandising rules
+  - title: Plan
+    text: LLM agents turn the brief into a plan
+  - title: Generate
+    text: The plan becomes a planogram
+  - title: Check
+    text: Automated evaluation finds errors and guides corrections
+
+physics:
+  title: Before this, physics
+  text: |
+    I did my PhD at IMSc Chennai and two years as a research associate at NISER, working on asymptotic symmetries and celestial holography. The papers are on the [publications](/publications/) page.
+
 announcements:
   enabled: true
-  scrollable: false
   limit: 5
-
-social: true
 ---
 
-I build multi-agent systems at Target India, where I became a full-time engineer in December 2026 after working as a contractor through eTeam India. Most of my time goes into a Google ADK system that generates store planograms. My part is turning category managers' notes into a spec the agents can follow, checking what the agents produce against it, and keeping the context small enough that the system still behaves on shelves with a thousand-plus items.
+<section class="ed-row" markdown="1">
 
-Before this I was a theoretical physicist. I did my PhD at IMSc Chennai and then spent two years as a research associate at NISER, working on asymptotic symmetries, celestial holography and Carrollian CFTs. Physics taught me to pull ideas apart slowly, to care about definitions, and to distrust any explanation that feels finished too early. I still work that way, and I still pick up a research problem now and then.
+## What I'm interested in
 
-## Things I've built
+Outside retail, I'm most interested in how AI can be applied to healthcare and climate science.
 
-- **[Pulsar](https://pulsar-jobs-agent.web.app)**: search physics job postings in plain English. It pulls jobs from INSPIRE-HEP, asks a follow-up question when a query is too vague, and searches the web when INSPIRE has nothing. ([code](https://github.com/nisg-phys/INSPIRE-JOB-AGENT))
-- **[RAG for Python 3.14](https://ragbot-python.web.app)**: ask questions about the Python docs. It combines vector search with keyword search so exact function names still match. ([code](https://github.com/nisg-phys/RAG-for-Python3.14))
+I spend a lot of my spare time learning, from physics-informed neural networks to the foundations of JAX and building neural network pieces from scratch. Right now I'm trying to understand the logit lens, a way to see a language model's guess form layer by layer. My notes are on the [learning](/learning/) page.
 
-More on the [projects](/projects/) page. My papers are on [publications](/publications/), and the full history is in my [CV](/cv/).
+What I care about most is agents that can be checked and search that finds the right thing. There's more on the [research](/research/) page.
+
+Alongside my job, I've built a physics job search agent and a question-answering tool for the Python docs. Both are on the [projects](/projects/) page.
+
+</section>

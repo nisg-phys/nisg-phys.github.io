@@ -25,10 +25,12 @@ Find your change on the left; edit only what is on the right.
 
 ## Stop sign
 
+**This is a personal site, so its custom theme is the exception:** `_layouts/home.liquid`, `_includes/` and `assets/css/main.scss` are deliberate local files. Overrides of gem-owned files are tracked in `.al-folio-overrides.yml`.
+
 **If your change would create any of these paths in this repo, it belongs in a gem instead:**
 
 ```
-_layouts/   _includes/   _sass/   _scripts/   assets/tailwind/   tailwind.config.js   assets/webfonts/
+_sass/   _scripts/   assets/tailwind/   tailwind.config.js   assets/webfonts/
 ```
 
 `npm run lint:style-contract` fails CI when any of them exists here, and it also rejects `build:css` / `build:tailwind` npm scripts. Do not add a starter-local Tailwind or CSS build pipeline.

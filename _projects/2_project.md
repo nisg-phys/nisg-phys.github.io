@@ -4,6 +4,7 @@ title: Production RAG System — RAG-for-Python 3.14
 description: A production RAG service combining dense vector search (Pinecone) and BM25 keyword scoring via Reciprocal Rank Fusion, with a change-aware ingestion pipeline, deployed on Google Cloud Run with a Firebase-hosted frontend.
 importance: 2
 category: work
+demo: https://ragbot-python.web.app
 github: https://github.com/nisg-phys/RAG-for-Python3.14
 ---
 

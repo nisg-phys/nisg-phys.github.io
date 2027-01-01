@@ -6,9 +6,7 @@ nav: true
 nav_order: 4
 ---
 
-Most of my physics research work asks one question: what symmetries does gravity have? A symmetry is a change you can make to a system that leaves the physics the same, like rotating a perfect sphere. Gravity turns out to have far more of these than anyone expected, hidden at the very edges of space. Studying them is one route to holography, the idea that everything happening inside a region of space can be described by a simpler theory living on its boundary, much like a hologram stores a 3D image on a flat sheet.
-
-Under each paper below is a short summary written for non-specialists. Publication records and citation details are also available through my [INSPIRE-HEP profile](https://inspirehep.net/authors/2148050?ui-citation-summary=true).
+Under each paper below is a short summary written for non-specialists. For the bigger picture behind them, see the [research](/research/) page. Publication records and citation details are also available through my [INSPIRE-HEP profile](https://inspirehep.net/authors/2148050?ui-citation-summary=true).
 
 1. **S. Banerjee, N. Gupta, S. Misra**
    _Worldsheet CFT<sub>2</sub> and Celestial CFT<sub>2</sub>: An AdS<sub>3</sub>-CFT<sub>2</sub> Perspective._ [Phys. Rev. D 114, 046001](https://journals.aps.org/prd/abstract/10.1103/hxq4-172y).
@@ -39,3 +37,4 @@ Under each paper below is a short summary written for non-specialists. Publicati
    _Constructing Carrollian CFTs._ [J. High Energ. Phys. 2021, 194](<https://doi.org/10.1007/JHEP03(2021)194>).
 
    Imagine slowing the speed of light down to zero. Nothing can move, yet the resulting physics is surprisingly rich, and it is thought to be the right language for describing flat, ordinary spacetime holographically. We built explicit examples of theories that live in this strange limit, so the idea could be tested on something concrete.
+   {: .ed-publications}
