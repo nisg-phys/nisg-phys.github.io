@@ -40,7 +40,7 @@ cv:
         end_date: 2026-12
         summary: Built retail automation systems and compared production architectures on accuracy, cost, and operational fit.
         highlights:
-          - Built skills-based retail automation workflows using Google ADK-style architecture for merchandising and planogram generation
+          - Built multi-agent LLM workflows for merchandising and planogram automation
           - Developed evaluation, testing, and observability workflows to verify constraints and make architecture tradeoffs easier to measure
 
       - company: National Institute of Science Education and Research (NISER)
@@ -69,9 +69,9 @@ cv:
           - "Banerjee S."
           - "Gupta N."
           - "Misra S."
-        journal: "arXiv:2506.14891 [hep-th]"
-        date: 2025
-        summary: Preprint.
+        journal: "Phys. Rev. D 114, 046001"
+        date: 2026
+        summary: Published in Phys. Rev. D 114, 046001 (2026).
 
       - title: "Chiral Λ-bms4 Symmetry of 3D Conformal Gravity"
         authors:

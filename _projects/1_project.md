@@ -4,6 +4,7 @@ title: Job Search Agent — Pulsar (INSPIRE-HEP)
 description: Natural-language search over INSPIRE-HEP physics job postings, with LLM query parsing, a pgvector semantic cache, multi-provider LLM failover, a guarded web-search fallback, and paper enrichment, deployed on Google Cloud Run with a Firebase-hosted frontend.
 importance: 1
 category: work
+demo: https://pulsar-jobs-agent.web.app
 github: https://github.com/nisg-phys/INSPIRE-JOB-AGENT
 ---
 

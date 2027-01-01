@@ -1,0 +1,17 @@
+<footer class="ed-footer" role="contentinfo">
+  <div class="container">
+    <p class="ed-footer-note">{{ site.contact_note }}</p>
+    <ul>
+      <li><a href="mailto:{{ site.data.socials.email }}">Email</a></li>
+      <li><a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a></li>
+      <li><a href="https://inspirehep.net/authors/{{ site.data.socials.inspirehep_id }}">INSPIRE-HEP</a></li>
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+    <p class="ed-footer-legal">
+      &copy; {{ site.time | date: '%Y' }}
+      {{ site.first_name }}
+      {{ site.last_name }}. {{ site.footer_text }}
+    </p>
+  </div>
+</footer>
