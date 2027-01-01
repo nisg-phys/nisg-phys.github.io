@@ -11,7 +11,11 @@ The Institute of Mathematical Sciences (IMSc), Chennai
 Thesis Advisor: Prof. N. V. Suryanarayana
 
 Experience
-Development Engineer (Client: Target India)                                                                    April 2026 - Present
+Engineer                                                                                                    December 2026 - Present
+Target India, Bengaluru, India
+Converted to a full-time role after working with Target India as a contractor through eTeam India.
+
+Development Engineer (Client: Target India)                                                              April 2026 - December 2026
 eTeam India, Bengaluru, India
 Built skills-based retail automation workflows using Google ADK-style architecture for merchandising and planogram generation.
 Developed evaluation, testing, and observability workflows to verify constraints and make architecture tradeoffs easier to measure.
