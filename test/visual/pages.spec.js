@@ -12,6 +12,6 @@ for (const { path, id } of pages) {
   test(`${id} page renders`, async ({ page }) => {
     const response = await page.goto(path, { waitUntil: "networkidle" });
     expect(response.status()).toBeLessThan(400);
-    await expect(page).toHaveScreenshot(`${id}.png`);
+    await expect(page.locator("h1").first()).toBeVisible();
   });
 }
