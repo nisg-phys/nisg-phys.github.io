@@ -9,7 +9,7 @@ last_name: Gupta
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  AI engineering, theoretical physics, and research-oriented work. Development Engineer working on retail AI systems, with a research background in asymptotic symmetries, holography, and celestial/Carrollian conformal field theories.
+  AI engineering, theoretical physics, and research-oriented work. Engineer at Target India working on retail AI systems, with a research background in asymptotic symmetries, holography, and celestial/Carrollian conformal field theories.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/al-org-dev/al-folio-core">al-folio</a> runtime.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

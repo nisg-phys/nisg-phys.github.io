@@ -1,6 +1,6 @@
 cv:
   name: Nishant Gupta
-  headline: Development Engineer, PhD in Theoretical Physics
+  headline: Engineer at Target India, PhD in Theoretical Physics
   email: nishantgupta.phy@gmail.com
   location: Bengaluru, India
 
@@ -26,12 +26,19 @@ cv:
           - "Research on asymptotic symmetries, holography, and celestial/Carrollian conformal field theories"
 
     Experience:
+      - company: Target India
+        position: Engineer
+        location: Bengaluru, India
+        start_date: 2026-12
+        end_date: present
+        summary: Converted to a full-time role after working with Target India as a contractor through eTeam India.
+
       - company: "eTeam India (Client: Target India)"
         position: Development Engineer
         location: Bengaluru, India
         start_date: 2026-04
-        end_date: present
-        summary: Building retail automation systems and comparing production architectures on accuracy, cost, and operational fit.
+        end_date: 2026-12
+        summary: Built retail automation systems and compared production architectures on accuracy, cost, and operational fit.
         highlights:
           - Built skills-based retail automation workflows using Google ADK-style architecture for merchandising and planogram generation
           - Developed evaluation, testing, and observability workflows to verify constraints and make architecture tradeoffs easier to measure

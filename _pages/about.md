@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: AI engineer at eTeam India, working with Target. PhD in theoretical physics.
+subtitle: AI engineer at Target India. PhD in theoretical physics.
 
 announcements:
   enabled: true
@@ -12,7 +12,7 @@ announcements:
 social: true
 ---
 
-I build multi-agent systems for Target India, where I work through eTeam India. Most of my time goes into a Google ADK system that generates store planograms. My part is turning category managers' notes into a spec the agents can follow, checking what the agents produce against it, and keeping the context small enough that the system still behaves on shelves with a thousand-plus items.
+I build multi-agent systems at Target India, where I became a full-time engineer in December 2026 after working as a contractor through eTeam India. Most of my time goes into a Google ADK system that generates store planograms. My part is turning category managers' notes into a spec the agents can follow, checking what the agents produce against it, and keeping the context small enough that the system still behaves on shelves with a thousand-plus items.
 
 Before this I was a theoretical physicist. I did my PhD at IMSc Chennai and then spent two years as a research associate at NISER, working on asymptotic symmetries, celestial holography and Carrollian CFTs. Physics taught me to pull ideas apart slowly, to care about definitions, and to distrust any explanation that feels finished too early. I still work that way, and I still pick up a research problem now and then.
 
